@@ -1,0 +1,1199 @@
+Schuljahr;Stadtteil zus.;Schulart (Grundschule, Oberschule, Gymnasium);Schüler insgesamt;Schüler männlich;Schüler weiblich;Schulen
+2017/2018;02 Pirnaische Vorstadt;Grundschule;217;126;91;1
+2017/2018;02 Pirnaische Vorstadt;Gymnasium;1613;799;814;2
+2017/2018;03 Seevorstadt-Ost;Grundschule;476;241;235;2
+2017/2018;03 Seevorstadt-Ost;Gymnasium;1098;626;472;1
+2017/2018;03 Seevorstadt-Ost;Förderschule;75;69;6;1
+2017/2018;04 Wilsdruffer Vs./Seevs.-West;Grundschule;445;215;230;2
+2017/2018;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;283;140;143;1
+2017/2018;05 Friedrichstadt;Grundschule;160;85;75;1
+2017/2018;05 Friedrichstadt;Oberschule;259;152;107;1
+2017/2018;05 Friedrichstadt;Gymnasium;504;255;249;1
+2017/2018;06 Johannstadt-Nord;Grundschule;264;134;130;1
+2017/2018;06 Johannstadt-Nord;Oberschule;434;241;193;1
+2017/2018;06 Johannstadt-Nord;Abendgymnasium;99;59;40;1
+2017/2018;07 Johannstadt-Süd;Grundschule;281;124;157;1
+2017/2018;07 Johannstadt-Süd;Gymnasium;933;472;461;1
+2017/2018;07 Johannstadt-Süd;Förderschule;187;103;84;1
+2017/2018;11 Äußere Neustadt (Antonstadt);Grundschule;363;192;171;1
+2017/2018;11 Äußere Neustadt (Antonstadt);Oberschule;211;119;92;1
+2017/2018;11 Äußere Neustadt (Antonstadt);Gymnasium;698;391;307;1
+2017/2018;12 Radeberger Vorstadt;Grundschule;564;275;289;2
+2017/2018;12 Radeberger Vorstadt;Förderschule;451;289;162;2
+2017/2018;12 Radeberger Vorstadt;freie Waldorfschule;799;369;430;1
+2017/2018;13 Innere Neustadt;Grundschule;378;169;209;1
+2017/2018;13 Innere Neustadt;Oberschule;389;189;200;1
+2017/2018;13 Innere Neustadt;Gymnasium;770;230;540;1
+2017/2018;14 Leipziger Vorstadt;Grundschule;443;246;197;2
+2017/2018;14 Leipziger Vorstadt;Oberschule;25;13;12;1
+2017/2018;15 Albertstadt;Grundschule;184;101;83;2
+2017/2018;15 Albertstadt;Oberschule;150;82;68;2
+2017/2018;15 Albertstadt;freie Waldorfschule;120;61;59;1
+2017/2018;21 Pieschen-Süd;Grundschule;422;194;228;2
+2017/2018;21 Pieschen-Süd;Oberschule;378;184;194;1
+2017/2018;21 Pieschen-Süd;Förderschule;237;141;96;1
+2017/2018;22 Mickten;Grundschule;563;316;247;2
+2017/2018;22 Mickten;Oberschule;453;241;212;1
+2017/2018;23 Kaditz;Grundschule;269;144;125;1
+2017/2018;24 Trachau;Grundschule;388;166;222;1
+2017/2018;24 Trachau;Oberschule;523;274;249;1
+2017/2018;25 Pieschen-N/Trachenberge;Grundschule;504;270;234;2
+2017/2018;25 Pieschen-N/Trachenberge;Oberschule;54;30;24;1
+2017/2018;25 Pieschen-N/Trachenberge;Gymnasium;773;336;437;2
+2017/2018;25 Pieschen-N/Trachenberge;Förderschule;107;69;38;1
+2017/2018;31 Klotzsche;Grundschule;535;271;264;3
+2017/2018;31 Klotzsche;Oberschule;335;178;157;1
+2017/2018;31 Klotzsche;Gymnasium;849;412;437;1
+2017/2018;32 Hellerau/Wilschdorf;Grundschule;362;190;172;2
+2017/2018;35 Weixdorf;Grundschule;304;142;162;1
+2017/2018;35 Weixdorf;Oberschule;362;187;175;1
+2017/2018;36 Langebrück/Schönborn;Grundschule;206;112;94;1
+2017/2018;41 Loschwitz/Wachwitz;Grundschule;195;94;101;1
+2017/2018;41 Loschwitz/Wachwitz;Oberschule;389;195;194;1
+2017/2018;42 Bühlau/Weißer Hirsch;Grundschule;576;267;309;2
+2017/2018;42 Bühlau/Weißer Hirsch;Gymnasium;1229;581;648;1
+2017/2018;43 Hosterwitz/Pillnitz;Grundschule;93;43;50;1
+2017/2018;43 Hosterwitz/Pillnitz;Oberschule;302;195;107;1
+2017/2018;45 Weißig;Grundschule;177;92;85;1
+2017/2018;45 Weißig;Oberschule;313;164;149;1
+2017/2018;47 Schönfeld/Schullwitz;Grundschule;282;151;131;1
+2017/2018;51 Blasewitz;Grundschule;713;357;356;2
+2017/2018;51 Blasewitz;Gymnasium;273;135;138;2
+2017/2018;52 Striesen-Ost;Grundschule;305;159;146;1
+2017/2018;52 Striesen-Ost;Oberschule;403;243;160;1
+2017/2018;52 Striesen-Ost;Gymnasium;838;424;414;1
+2017/2018;52 Striesen-Ost;Förderschule;123;84;39;2
+2017/2018;53 Striesen-Süd;Grundschule;409;208;201;2
+2017/2018;53 Striesen-Süd;Oberschule;221;100;121;1
+2017/2018;54 Striesen-West;Grundschule;565;272;293;2
+2017/2018;54 Striesen-West;Oberschule;247;134;113;1
+2017/2018;54 Striesen-West;Gymnasium;727;538;189;2
+2017/2018;55 Tolkewitz/Seidnitz-Nord;Grundschule;538;267;271;2
+2017/2018;55 Tolkewitz/Seidnitz-Nord;Oberschule;707;380;327;2
+2017/2018;56 Seidnitz/Dobritz;Grundschule;611;300;311;2
+2017/2018;56 Seidnitz/Dobritz;Förderschule;131;71;60;1
+2017/2018;57 Gruna;Grundschule;306;140;166;1
+2017/2018;57 Gruna;Oberschule;448;228;220;2
+2017/2018;57 Gruna;Gymnasium;731;357;374;1
+2017/2018;57 Gruna;Abendoberschule;369;256;113;1
+2017/2018;61 Leuben;Grundschule;347;185;162;2
+2017/2018;61 Leuben;Oberschule;754;336;418;2
+2017/2018;61 Leuben;Gymnasium;527;249;278;1
+2017/2018;62 Laubegast;Grundschule;394;181;213;1
+2017/2018;62 Laubegast;Oberschule;466;253;213;1
+2017/2018;63 Kleinzschachwitz;Grundschule;593;288;305;3
+2017/2018;64 Großzschachwitz;Grundschule;218;105;113;1
+2017/2018;64 Großzschachwitz;Oberschule;162;80;82;1
+2017/2018;64 Großzschachwitz;Gymnasium;405;186;219;1
+2017/2018;71 Prohlis-Nord;Grundschule;619;293;326;2
+2017/2018;71 Prohlis-Nord;Oberschule;434;231;203;1
+2017/2018;71 Prohlis-Nord;Gymnasium;931;418;513;1
+2017/2018;72 Prohlis-Süd;Förderschule;211;125;86;1
+2017/2018;73 Niedersedlitz;Grundschule;308;159;149;1
+2017/2018;74 Lockwitz;Grundschule;213;109;104;1
+2017/2018;74 Lockwitz;Oberschule;82;49;33;1
+2017/2018;75 Leubnitz-Neuostra;Grundschule;324;177;147;1
+2017/2018;75 Leubnitz-Neuostra;Oberschule;491;236;255;1
+2017/2018;75 Leubnitz-Neuostra;Förderschule;81;76;5;1
+2017/2018;76 Strehlen;Grundschule;517;258;259;2
+2017/2018;76 Strehlen;Oberschule;308;164;144;1
+2017/2018;76 Strehlen;Förderschule;155;94;61;1
+2017/2018;81 Südvorstadt-West;Grundschule;239;122;117;1
+2017/2018;81 Südvorstadt-West;Förderschule;83;62;21;1
+2017/2018;82 Südvorstadt-Ost;Grundschule;283;156;127;1
+2017/2018;82 Südvorstadt-Ost;Oberschule;425;252;173;1
+2017/2018;82 Südvorstadt-Ost;Gymnasium;223;77;146;1
+2017/2018;83 Räcknitz/Zschertnitz;Gymnasium;1038;471;567;1
+2017/2018;84 Kleinpestitz/Mockritz;Grundschule;1024;521;503;4
+2017/2018;84 Kleinpestitz/Mockritz;Förderschule;72;38;34;1
+2017/2018;85 Coschütz/Gittersee;Grundschule;211;99;112;1
+2017/2018;86 Plauen;Oberschule;391;211;180;1
+2017/2018;86 Plauen;Gymnasium;789;391;398;1
+2017/2018;90 Cossebaude/Mobschatz/Oberw.;Grundschule;200;92;108;1
+2017/2018;90 Cossebaude/Mobschatz/Oberw.;Oberschule;364;217;147;1
+2017/2018;91 Cotta;Grundschule;393;187;206;1
+2017/2018;91 Cotta;Gymnasium;904;455;449;1
+2017/2018;91 Cotta;Förderschule;253;150;103;1
+2017/2018;92 Löbtau-Nord;Grundschule;301;150;151;1
+2017/2018;92 Löbtau-Nord;Oberschule;379;185;194;1
+2017/2018;93 Löbtau-Süd;Grundschule;305;153;152;1
+2017/2018;93 Löbtau-Süd;Oberschule;327;157;170;1
+2017/2018;94 Naußlitz;Grundschule;206;94;112;1
+2017/2018;95 Gorbitz-Süd;Grundschule;465;256;209;2
+2017/2018;95 Gorbitz-Süd;Gymnasium;204;104;100;1
+2017/2018;96 Gorbitz-Ost;Gymnasium;450;254;196;1
+2017/2018;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;353;187;166;1
+2017/2018;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;380;197;183;1
+2017/2018;98 Briesnitz;Grundschule;582;295;287;3
+2017/2018;98 Briesnitz;Oberschule;405;207;198;1
+2017/2018;98 Briesnitz;Förderschule;94;65;29;1
+2017/2018;99 Altfranken/Gompitz;Grundschule;103;46;57;1
+2018/2019;02 Pirnaische Vorstadt;Gymnasium;2428;1223;1205;3
+2018/2019;03 Seevorstadt-Ost;Grundschule;509;260;249;2
+2018/2019;03 Seevorstadt-Ost;Gymnasium;1140;632;508;1
+2018/2019;03 Seevorstadt-Ost;Förderschule;75;68;7;1
+2018/2019;04 Wilsdruffer Vs./Seevs.-West;Grundschule;481;242;239;2
+2018/2019;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;268;127;141;1
+2018/2019;05 Friedrichstadt;Grundschule;201;106;95;2
+2018/2019;05 Friedrichstadt;Oberschule;254;151;103;1
+2018/2019;05 Friedrichstadt;Gymnasium;492;272;220;1
+2018/2019;06 Johannstadt-Nord;Grundschule;287;144;143;1
+2018/2019;06 Johannstadt-Nord;Oberschule;453;263;190;1
+2018/2019;06 Johannstadt-Nord;Abendgymnasium;91;46;45;1
+2018/2019;07 Johannstadt-Süd;Grundschule;305;151;154;1
+2018/2019;07 Johannstadt-Süd;Gymnasium;981;497;484;1
+2018/2019;07 Johannstadt-Süd;Förderschule;180;97;83;1
+2018/2019;11 Äußere Neustadt (Antonstadt);Grundschule;362;195;167;1
+2018/2019;11 Äußere Neustadt (Antonstadt);Oberschule;228;139;89;1
+2018/2019;12 Radeberger Vorstadt;Grundschule;563;273;290;2
+2018/2019;12 Radeberger Vorstadt;Förderschule;461;300;161;2
+2018/2019;12 Radeberger Vorstadt;freie Waldorfschule;785;359;426;1
+2018/2019;13 Innere Neustadt;Grundschule;386;183;203;1
+2018/2019;13 Innere Neustadt;Oberschule;379;191;188;1
+2018/2019;13 Innere Neustadt;Gymnasium;759;236;523;1
+2018/2019;14 Leipziger Vorstadt;Grundschule;467;270;197;2
+2018/2019;14 Leipziger Vorstadt;Oberschule;31;17;14;1
+2018/2019;15 Albertstadt;Grundschule;183;103;80;2
+2018/2019;15 Albertstadt;Oberschule;193;112;81;2
+2018/2019;15 Albertstadt;freie Waldorfschule;146;73;73;1
+2018/2019;21 Pieschen-Süd;Grundschule;393;186;207;2
+2018/2019;21 Pieschen-Süd;Oberschule;378;188;190;1
+2018/2019;21 Pieschen-Süd;Gymnasium;211;93;118;1
+2018/2019;21 Pieschen-Süd;Förderschule;233;141;92;1
+2018/2019;22 Mickten;Grundschule;566;304;262;2
+2018/2019;22 Mickten;Oberschule;453;234;219;1
+2018/2019;23 Kaditz;Grundschule;258;140;118;1
+2018/2019;24 Trachau;Grundschule;379;157;222;1
+2018/2019;24 Trachau;Oberschule;528;276;252;1
+2018/2019;25 Pieschen-N/Trachenberge;Grundschule;542;303;239;2
+2018/2019;25 Pieschen-N/Trachenberge;Oberschule;128;68;60;1
+2018/2019;25 Pieschen-N/Trachenberge;Gymnasium;732;327;405;1
+2018/2019;25 Pieschen-N/Trachenberge;Förderschule;101;63;38;1
+2018/2019;31 Klotzsche;Grundschule;480;252;228;2
+2018/2019;31 Klotzsche;Oberschule;342;178;164;1
+2018/2019;31 Klotzsche;Gymnasium;899;432;467;1
+2018/2019;32 Hellerau/Wilschdorf;Grundschule;365;180;185;2
+2018/2019;35 Weixdorf;Grundschule;313;158;155;1
+2018/2019;35 Weixdorf;Oberschule;402;204;198;1
+2018/2019;36 Langebrück/Schönborn;Grundschule;204;110;94;1
+2018/2019;41 Loschwitz/Wachwitz;Grundschule;199;99;100;1
+2018/2019;41 Loschwitz/Wachwitz;Oberschule;423;213;210;1
+2018/2019;42 Bühlau/Weißer Hirsch;Grundschule;622;294;328;2
+2018/2019;42 Bühlau/Weißer Hirsch;Gymnasium;1262;581;681;1
+2018/2019;43 Hosterwitz/Pillnitz;Grundschule;98;50;48;1
+2018/2019;43 Hosterwitz/Pillnitz;Oberschule;313;204;109;1
+2018/2019;45 Weißig;Grundschule;178;95;83;1
+2018/2019;45 Weißig;Oberschule;354;188;166;1
+2018/2019;47 Schönfeld/Schullwitz;Grundschule;294;154;140;1
+2018/2019;51 Blasewitz;Grundschule;729;373;356;2
+2018/2019;51 Blasewitz;Gymnasium;146;65;81;1
+2018/2019;52 Striesen-Ost;Grundschule;310;159;151;1
+2018/2019;52 Striesen-Ost;Oberschule;409;247;162;1
+2018/2019;52 Striesen-Ost;Gymnasium;857;418;439;1
+2018/2019;52 Striesen-Ost;Förderschule;126;85;41;2
+2018/2019;53 Striesen-Süd;Grundschule;428;210;218;2
+2018/2019;53 Striesen-Süd;Oberschule;218;99;119;1
+2018/2019;54 Striesen-West;Grundschule;577;288;289;2
+2018/2019;54 Striesen-West;Oberschule;249;134;115;1
+2018/2019;54 Striesen-West;Gymnasium;755;551;204;2
+2018/2019;55 Tolkewitz/Seidnitz-Nord;Grundschule;545;265;280;2
+2018/2019;55 Tolkewitz/Seidnitz-Nord;Oberschule;798;426;372;2
+2018/2019;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1007;548;459;2
+2018/2019;56 Seidnitz/Dobritz;Grundschule;648;318;330;2
+2018/2019;56 Seidnitz/Dobritz;Förderschule;125;63;62;1
+2018/2019;57 Gruna;Grundschule;298;136;162;1
+2018/2019;57 Gruna;Oberschule;479;237;242;2
+2018/2019;57 Gruna;Gymnasium;765;354;411;1
+2018/2019;57 Gruna;Abendoberschule;376;261;115;1
+2018/2019;61 Leuben;Grundschule;347;180;167;2
+2018/2019;61 Leuben;Oberschule;758;348;410;2
+2018/2019;61 Leuben;Gymnasium;525;238;287;1
+2018/2019;62 Laubegast;Grundschule;405;199;206;1
+2018/2019;62 Laubegast;Oberschule;429;244;185;1
+2018/2019;63 Kleinzschachwitz;Grundschule;585;292;293;3
+2018/2019;64 Großzschachwitz;Grundschule;228;112;116;1
+2018/2019;64 Großzschachwitz;Oberschule;157;80;77;1
+2018/2019;64 Großzschachwitz;Gymnasium;406;191;215;1
+2018/2019;71 Prohlis-Nord;Grundschule;606;284;322;2
+2018/2019;71 Prohlis-Nord;Oberschule;422;225;197;1
+2018/2019;71 Prohlis-Nord;Gymnasium;940;423;517;1
+2018/2019;72 Prohlis-Süd;Förderschule;204;121;83;1
+2018/2019;73 Niedersedlitz;Grundschule;319;162;157;1
+2018/2019;74 Lockwitz;Grundschule;205;109;96;1
+2018/2019;74 Lockwitz;Oberschule;120;66;54;1
+2018/2019;75 Leubnitz-Neuostra;Grundschule;315;165;150;1
+2018/2019;75 Leubnitz-Neuostra;Oberschule;482;229;253;1
+2018/2019;75 Leubnitz-Neuostra;Förderschule;83;77;6;1
+2018/2019;76 Strehlen;Grundschule;532;269;263;2
+2018/2019;76 Strehlen;Oberschule;293;161;132;1
+2018/2019;76 Strehlen;Förderschule;175;109;66;1
+2018/2019;81 Südvorstadt-West;Grundschule;244;116;128;1
+2018/2019;81 Südvorstadt-West;Gymnasium;608;332;276;1
+2018/2019;81 Südvorstadt-West;Förderschule;103;72;31;1
+2018/2019;82 Südvorstadt-Ost;Oberschule;445;246;199;1
+2018/2019;82 Südvorstadt-Ost;Gymnasium;218;77;141;1
+2018/2019;83 Räcknitz/Zschertnitz;Grundschule;200;96;104;1
+2018/2019;83 Räcknitz/Zschertnitz;Gymnasium;1010;474;536;1
+2018/2019;84 Kleinpestitz/Mockritz;Grundschule;463;257;206;2
+2018/2019;84 Kleinpestitz/Mockritz;Förderschule;75;38;37;1
+2018/2019;85 Coschütz/Gittersee;Grundschule;216;107;109;1
+2018/2019;86 Plauen;Grundschule;760;371;389;2
+2018/2019;86 Plauen;Oberschule;406;227;179;1
+2018/2019;90 Cossebaude/Mobschatz/Oberw.;Grundschule;203;95;108;1
+2018/2019;90 Cossebaude/Mobschatz/Oberw.;Oberschule;346;201;145;1
+2018/2019;91 Cotta;Grundschule;400;202;198;1
+2018/2019;91 Cotta;Gymnasium;883;420;463;1
+2018/2019;91 Cotta;Förderschule;244;151;93;1
+2018/2019;92 Löbtau-Nord;Grundschule;291;148;143;1
+2018/2019;92 Löbtau-Nord;Oberschule;381;189;192;1
+2018/2019;93 Löbtau-Süd;Grundschule;337;181;156;1
+2018/2019;93 Löbtau-Süd;Oberschule;353;169;184;1
+2018/2019;94 Naußlitz;Grundschule;558;291;267;3
+2018/2019;95 Gorbitz-Süd;Grundschule;493;261;232;2
+2018/2019;95 Gorbitz-Süd;Gymnasium;201;104;97;1
+2018/2019;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;332;175;157;1
+2018/2019;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;413;211;202;1
+2018/2019;98 Briesnitz;Grundschule;602;313;289;3
+2018/2019;98 Briesnitz;Oberschule;417;211;206;1
+2018/2019;98 Briesnitz;Förderschule;94;64;30;1
+2019/2020;02 Pirnaische Vorstadt;Gymnasium;2466;1229;1237;3
+2019/2020;03 Seevorstadt-Ost;Grundschule;531;275;256;2
+2019/2020;03 Seevorstadt-Ost;Gymnasium;1183;642;541;1
+2019/2020;03 Seevorstadt-Ost;Förderschule;75;69;6;1
+2019/2020;04 Wilsdruffer Vs./Seevs.-West;Grundschule;488;249;239;2
+2019/2020;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;259;127;132;1
+2019/2020;05 Friedrichstadt;Grundschule;287;152;135;3
+2019/2020;05 Friedrichstadt;Oberschule;240;144;96;1
+2019/2020;05 Friedrichstadt;Gymnasium;480;272;208;1
+2019/2020;06 Johannstadt-Nord;Grundschule;290;148;142;1
+2019/2020;06 Johannstadt-Nord;Oberschule;428;247;181;1
+2019/2020;06 Johannstadt-Nord;Abendgymnasium;67;28;39;1
+2019/2020;07 Johannstadt-Süd;Grundschule;335;166;169;1
+2019/2020;07 Johannstadt-Süd;Gymnasium;1008;495;513;1
+2019/2020;07 Johannstadt-Süd;Förderschule;186;101;85;1
+2019/2020;11 Äußere Neustadt (Antonstadt);Grundschule;349;184;165;1
+2019/2020;11 Äußere Neustadt (Antonstadt);Oberschule;223;136;87;1
+2019/2020;12 Radeberger Vorstadt;Grundschule;387;200;187;1
+2019/2020;12 Radeberger Vorstadt;Förderschule;442;288;154;2
+2019/2020;12 Radeberger Vorstadt;freie Waldorfschule;787;350;437;1
+2019/2020;13 Innere Neustadt;Grundschule;382;188;194;1
+2019/2020;13 Innere Neustadt;Oberschule;379;187;192;1
+2019/2020;13 Innere Neustadt;Gymnasium;738;234;504;1
+2019/2020;14 Leipziger Vorstadt;Grundschule;465;237;228;2
+2019/2020;14 Leipziger Vorstadt;Oberschule;31;22;9;1
+2019/2020;15 Albertstadt;Grundschule;201;107;94;2
+2019/2020;15 Albertstadt;Oberschule;216;116;100;2
+2019/2020;21 Pieschen-Süd;Grundschule;405;204;201;2
+2019/2020;21 Pieschen-Süd;Oberschule;370;187;183;1
+2019/2020;21 Pieschen-Süd;Förderschule;233;147;86;1
+2019/2020;22 Mickten;Grundschule;599;303;296;2
+2019/2020;22 Mickten;Oberschule;450;239;211;1
+2019/2020;23 Kaditz;Grundschule;276;151;125;1
+2019/2020;24 Trachau;Grundschule;397;173;224;1
+2019/2020;24 Trachau;Oberschule;537;264;273;1
+2019/2020;25 Pieschen-N/Trachenberge;Grundschule;568;318;250;2
+2019/2020;25 Pieschen-N/Trachenberge;Oberschule;251;145;106;1
+2019/2020;25 Pieschen-N/Trachenberge;Gymnasium;1968;928;1040;3
+2019/2020;25 Pieschen-N/Trachenberge;Förderschule;103;67;36;1
+2019/2020;31 Klotzsche;Grundschule;615;321;294;3
+2019/2020;31 Klotzsche;Oberschule;352;175;177;1
+2019/2020;32 Hellerau/Wilschdorf;Grundschule;358;175;183;2
+2019/2020;35 Weixdorf;Grundschule;288;143;145;1
+2019/2020;35 Weixdorf;Oberschule;423;221;202;1
+2019/2020;36 Langebrück/Schönborn;Grundschule;212;107;105;1
+2019/2020;41 Loschwitz/Wachwitz;Grundschule;197;98;99;1
+2019/2020;41 Loschwitz/Wachwitz;Oberschule;443;229;214;1
+2019/2020;42 Bühlau/Weißer Hirsch;Grundschule;622;301;321;3
+2019/2020;42 Bühlau/Weißer Hirsch;Oberschule;24;16;8;1
+2019/2020;42 Bühlau/Weißer Hirsch;Gymnasium;1256;574;682;1
+2019/2020;43 Hosterwitz/Pillnitz;Grundschule;99;51;48;1
+2019/2020;43 Hosterwitz/Pillnitz;Oberschule;313;189;124;1
+2019/2020;45 Weißig;Grundschule;184;92;92;1
+2019/2020;45 Weißig;Oberschule;417;227;190;1
+2019/2020;47 Schönfeld/Schullwitz;Grundschule;305;165;140;1
+2019/2020;51 Blasewitz;Grundschule;726;382;344;2
+2019/2020;51 Blasewitz;Gymnasium;149;64;85;1
+2019/2020;52 Striesen-Ost;Grundschule;314;157;157;1
+2019/2020;52 Striesen-Ost;Oberschule;423;255;168;1
+2019/2020;52 Striesen-Ost;Gymnasium;847;410;437;1
+2019/2020;52 Striesen-Ost;Förderschule;138;82;56;2
+2019/2020;53 Striesen-Süd;Grundschule;429;208;221;2
+2019/2020;53 Striesen-Süd;Oberschule;220;100;120;1
+2019/2020;54 Striesen-West;Grundschule;598;301;297;2
+2019/2020;54 Striesen-West;Oberschule;247;139;108;1
+2019/2020;54 Striesen-West;Gymnasium;756;543;213;2
+2019/2020;55 Tolkewitz/Seidnitz-Nord;Grundschule;556;288;268;2
+2019/2020;55 Tolkewitz/Seidnitz-Nord;Oberschule;870;480;390;2
+2019/2020;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1218;628;590;3
+2019/2020;56 Seidnitz/Dobritz;Grundschule;662;330;332;2
+2019/2020;56 Seidnitz/Dobritz;Förderschule;124;61;63;1
+2019/2020;57 Gruna;Grundschule;289;149;140;1
+2019/2020;57 Gruna;Oberschule;456;232;224;2
+2019/2020;57 Gruna;Gymnasium;798;358;440;1
+2019/2020;57 Gruna;Abendoberschule;366;245;121;1
+2019/2020;61 Leuben;Grundschule;357;192;165;2
+2019/2020;61 Leuben;Oberschule;760;363;397;2
+2019/2020;61 Leuben;Gymnasium;531;229;302;1
+2019/2020;62 Laubegast;Grundschule;418;209;209;1
+2019/2020;62 Laubegast;Oberschule;415;221;194;1
+2019/2020;63 Kleinzschachwitz;Grundschule;579;304;275;3
+2019/2020;64 Großzschachwitz;Grundschule;232;109;123;1
+2019/2020;64 Großzschachwitz;Oberschule;150;76;74;1
+2019/2020;64 Großzschachwitz;Gymnasium;420;200;220;1
+2019/2020;71 Prohlis-Nord;Grundschule;619;288;331;2
+2019/2020;71 Prohlis-Nord;Oberschule;447;233;214;1
+2019/2020;71 Prohlis-Nord;Gymnasium;955;422;533;1
+2019/2020;72 Prohlis-Süd;Förderschule;198;120;78;1
+2019/2020;73 Niedersedlitz;Grundschule;310;150;160;1
+2019/2020;73 Niedersedlitz;freie Waldorfschule;202;96;106;1
+2019/2020;74 Lockwitz;Grundschule;212;116;96;1
+2019/2020;74 Lockwitz;Oberschule;158;84;74;1
+2019/2020;75 Leubnitz-Neuostra;Grundschule;324;170;154;1
+2019/2020;75 Leubnitz-Neuostra;Oberschule;486;237;249;1
+2019/2020;75 Leubnitz-Neuostra;Förderschule;84;76;8;1
+2019/2020;76 Strehlen;Grundschule;555;297;258;2
+2019/2020;76 Strehlen;Oberschule;306;167;139;1
+2019/2020;76 Strehlen;Förderschule;169;108;61;1
+2019/2020;81 Südvorstadt-West;Grundschule;229;104;125;1
+2019/2020;81 Südvorstadt-West;Gymnasium;765;402;363;1
+2019/2020;81 Südvorstadt-West;Förderschule;117;81;36;1
+2019/2020;82 Südvorstadt-Ost;Grundschule;272;141;131;1
+2019/2020;82 Südvorstadt-Ost;Oberschule;434;240;194;1
+2019/2020;82 Südvorstadt-Ost;Gymnasium;216;75;141;1
+2019/2020;83 Räcknitz/Zschertnitz;Grundschule;208;94;114;1
+2019/2020;83 Räcknitz/Zschertnitz;Gymnasium;1013;461;552;1
+2019/2020;84 Kleinpestitz/Mockritz;Grundschule;300;163;137;2
+2019/2020;84 Kleinpestitz/Mockritz;Oberschule;68;39;29;1
+2019/2020;84 Kleinpestitz/Mockritz;Förderschule;72;33;39;1
+2019/2020;85 Coschütz/Gittersee;Grundschule;205;98;107;1
+2019/2020;86 Plauen;Grundschule;787;400;387;2
+2019/2020;86 Plauen;Oberschule;403;222;181;1
+2019/2020;90 Cossebaude/Mobschatz/Oberw.;Grundschule;221;100;121;1
+2019/2020;90 Cossebaude/Mobschatz/Oberw.;Oberschule;352;203;149;1
+2019/2020;91 Cotta;Grundschule;398;202;196;1
+2019/2020;91 Cotta;Gymnasium;852;408;444;1
+2019/2020;91 Cotta;Förderschule;248;148;100;1
+2019/2020;92 Löbtau-Nord;Grundschule;286;153;133;1
+2019/2020;92 Löbtau-Nord;Oberschule;434;213;221;1
+2019/2020;93 Löbtau-Süd;Grundschule;332;185;147;1
+2019/2020;93 Löbtau-Süd;Oberschule;363;174;189;1
+2019/2020;94 Naußlitz;Grundschule;521;281;240;2
+2019/2020;95 Gorbitz-Süd;Grundschule;459;237;222;2
+2019/2020;95 Gorbitz-Süd;Gymnasium;204;103;101;1
+2019/2020;96 Gorbitz-Ost;Gymnasium;42;24;18;1
+2019/2020;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;328;163;165;1
+2019/2020;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;399;200;199;1
+2019/2020;98 Briesnitz;Grundschule;630;325;305;3
+2019/2020;98 Briesnitz;Oberschule;435;228;207;1
+2019/2020;98 Briesnitz;Förderschule;93;62;31;1
+2019/2020;99 Altfranken/Gompitz;Grundschule;102;51;51;1
+2020/2021;02 Pirnaische Vorstadt;Gymnasium;2525;1263;1262;3
+2020/2021;03 Seevorstadt-Ost;Grundschule;523;268;255;2
+2020/2021;03 Seevorstadt-Ost;Gymnasium;1211;656;555;1
+2020/2021;03 Seevorstadt-Ost;Förderschule;78;71;7;1
+2020/2021;04 Wilsdruffer Vs./Seevs.-West;Grundschule;486;254;232;2
+2020/2021;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;271;138;133;1
+2020/2021;05 Friedrichstadt;Grundschule;273;145;128;2
+2020/2021;05 Friedrichstadt;Oberschule;228;144;84;1
+2020/2021;05 Friedrichstadt;Gymnasium;470;262;208;1
+2020/2021;06 Johannstadt-Nord;Grundschule;286;149;137;1
+2020/2021;06 Johannstadt-Nord;Oberschule;399;230;169;1
+2020/2021;06 Johannstadt-Nord;Gymnasium;59;35;24;1
+2020/2021;06 Johannstadt-Nord;Abendgymnasium;76;35;41;1
+2020/2021;07 Johannstadt-Süd;Grundschule;351;185;166;1
+2020/2021;07 Johannstadt-Süd;Gymnasium;995;486;509;1
+2020/2021;07 Johannstadt-Süd;Förderschule;187;98;89;1
+2020/2021;11 Äußere Neustadt (Antonstadt);Grundschule;336;180;156;1
+2020/2021;11 Äußere Neustadt (Antonstadt);Oberschule;222;139;83;1
+2020/2021;12 Radeberger Vorstadt;Grundschule;394;201;193;1
+2020/2021;12 Radeberger Vorstadt;Förderschule;432;287;145;2
+2020/2021;12 Radeberger Vorstadt;freie Waldorfschule;793;358;435;1
+2020/2021;13 Innere Neustadt;Grundschule;370;181;189;1
+2020/2021;13 Innere Neustadt;Oberschule;380;202;178;1
+2020/2021;13 Innere Neustadt;Gymnasium;760;236;524;1
+2020/2021;14 Leipziger Vorstadt;Grundschule;564;287;277;3
+2020/2021;14 Leipziger Vorstadt;Oberschule;37;23;14;1
+2020/2021;15 Albertstadt;Grundschule;206;108;98;2
+2020/2021;15 Albertstadt;Oberschule;258;140;118;2
+2020/2021;21 Pieschen-Süd;Grundschule;397;196;201;2
+2020/2021;21 Pieschen-Süd;Oberschule;370;186;184;1
+2020/2021;21 Pieschen-Süd;Förderschule;242;154;88;1
+2020/2021;22 Mickten;Grundschule;583;281;302;2
+2020/2021;22 Mickten;Oberschule;457;251;206;1
+2020/2021;23 Kaditz;Grundschule;276;144;132;1
+2020/2021;24 Trachau;Grundschule;379;185;194;1
+2020/2021;24 Trachau;Oberschule;567;270;297;1
+2020/2021;25 Pieschen-N/Trachenberge;Grundschule;605;325;280;2
+2020/2021;25 Pieschen-N/Trachenberge;Oberschule;400;229;171;1
+2020/2021;25 Pieschen-N/Trachenberge;Gymnasium;2107;1001;1106;3
+2020/2021;25 Pieschen-N/Trachenberge;Förderschule;98;65;33;1
+2020/2021;31 Klotzsche;Grundschule;619;313;306;3
+2020/2021;31 Klotzsche;Oberschule;356;178;178;1
+2020/2021;32 Hellerau/Wilschdorf;Grundschule;372;182;190;2
+2020/2021;35 Weixdorf;Grundschule;296;146;150;1
+2020/2021;35 Weixdorf;Oberschule;424;220;204;1
+2020/2021;36 Langebrück/Schönborn;Grundschule;208;98;110;1
+2020/2021;41 Loschwitz/Wachwitz;Grundschule;193;92;101;1
+2020/2021;41 Loschwitz/Wachwitz;Oberschule;474;241;233;1
+2020/2021;42 Bühlau/Weißer Hirsch;Grundschule;640;327;313;3
+2020/2021;42 Bühlau/Weißer Hirsch;Oberschule;47;20;27;1
+2020/2021;42 Bühlau/Weißer Hirsch;Gymnasium;1258;589;669;1
+2020/2021;43 Hosterwitz/Pillnitz;Grundschule;94;51;43;1
+2020/2021;43 Hosterwitz/Pillnitz;Oberschule;299;176;123;1
+2020/2021;45 Weißig;Grundschule;184;94;90;1
+2020/2021;45 Weißig;Oberschule;431;227;204;1
+2020/2021;47 Schönfeld/Schullwitz;Grundschule;307;158;149;1
+2020/2021;51 Blasewitz;Grundschule;730;392;338;2
+2020/2021;51 Blasewitz;Gymnasium;148;69;79;1
+2020/2021;52 Striesen-Ost;Grundschule;316;145;171;1
+2020/2021;52 Striesen-Ost;Oberschule;402;223;179;1
+2020/2021;52 Striesen-Ost;Gymnasium;852;411;441;1
+2020/2021;52 Striesen-Ost;Förderschule;142;81;61;2
+2020/2021;53 Striesen-Süd;Grundschule;431;211;220;2
+2020/2021;53 Striesen-Süd;Oberschule;226;109;117;1
+2020/2021;54 Striesen-West;Grundschule;588;286;302;2
+2020/2021;54 Striesen-West;Oberschule;253;137;116;1
+2020/2021;54 Striesen-West;Gymnasium;773;546;227;2
+2020/2021;55 Tolkewitz/Seidnitz-Nord;Grundschule;556;292;264;2
+2020/2021;55 Tolkewitz/Seidnitz-Nord;Oberschule;902;483;419;2
+2020/2021;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1424;718;706;3
+2020/2021;56 Seidnitz/Dobritz;Grundschule;625;315;310;2
+2020/2021;56 Seidnitz/Dobritz;Förderschule;127;65;62;1
+2020/2021;57 Gruna;Grundschule;281;145;136;1
+2020/2021;57 Gruna;Oberschule;434;221;213;2
+2020/2021;57 Gruna;Gymnasium;814;379;435;1
+2020/2021;57 Gruna;Abendoberschule;341;225;116;1
+2020/2021;61 Leuben;Grundschule;357;182;175;2
+2020/2021;61 Leuben;Oberschule;748;349;399;2
+2020/2021;61 Leuben;Gymnasium;532;233;299;1
+2020/2021;62 Laubegast;Grundschule;416;204;212;1
+2020/2021;62 Laubegast;Oberschule;416;230;186;1
+2020/2021;63 Kleinzschachwitz;Grundschule;581;304;277;3
+2020/2021;64 Großzschachwitz;Grundschule;206;96;110;1
+2020/2021;64 Großzschachwitz;Oberschule;155;76;79;1
+2020/2021;64 Großzschachwitz;Gymnasium;425;193;232;1
+2020/2021;71 Prohlis-Nord;Grundschule;647;306;341;2
+2020/2021;71 Prohlis-Nord;Oberschule;428;215;213;1
+2020/2021;71 Prohlis-Nord;Gymnasium;964;436;528;1
+2020/2021;72 Prohlis-Süd;Förderschule;199;119;80;1
+2020/2021;73 Niedersedlitz;Grundschule;318;156;162;1
+2020/2021;73 Niedersedlitz;freie Waldorfschule;264;137;127;1
+2020/2021;74 Lockwitz;Grundschule;212;114;98;1
+2020/2021;74 Lockwitz;Oberschule;207;114;93;1
+2020/2021;75 Leubnitz-Neuostra;Grundschule;321;166;155;1
+2020/2021;75 Leubnitz-Neuostra;Oberschule;489;243;246;1
+2020/2021;75 Leubnitz-Neuostra;Förderschule;77;71;6;1
+2020/2021;76 Strehlen;Grundschule;522;269;253;2
+2020/2021;76 Strehlen;Oberschule;315;174;141;1
+2020/2021;76 Strehlen;Förderschule;169;106;63;1
+2020/2021;76 Strehlen;freie Waldorfschule;16;11;5;1
+2020/2021;81 Südvorstadt-West;Grundschule;219;101;118;1
+2020/2021;81 Südvorstadt-West;Gymnasium;924;481;443;1
+2020/2021;81 Südvorstadt-West;Förderschule;131;97;34;1
+2020/2021;82 Südvorstadt-Ost;Grundschule;273;129;144;1
+2020/2021;82 Südvorstadt-Ost;Oberschule;433;235;198;1
+2020/2021;82 Südvorstadt-Ost;Gymnasium;244;95;149;1
+2020/2021;83 Räcknitz/Zschertnitz;Grundschule;208;93;115;1
+2020/2021;83 Räcknitz/Zschertnitz;Gymnasium;1029;460;569;1
+2020/2021;84 Kleinpestitz/Mockritz;Grundschule;372;215;157;2
+2020/2021;84 Kleinpestitz/Mockritz;Oberschule;155;95;60;1
+2020/2021;84 Kleinpestitz/Mockritz;Förderschule;70;31;39;1
+2020/2021;85 Coschütz/Gittersee;Grundschule;201;95;106;1
+2020/2021;85 Coschütz/Gittersee;Oberschule;39;25;14;1
+2020/2021;86 Plauen;Grundschule;795;408;387;2
+2020/2021;86 Plauen;Oberschule;414;221;193;1
+2020/2021;90 Cossebaude/Mobschatz/Oberw.;Grundschule;224;99;125;1
+2020/2021;90 Cossebaude/Mobschatz/Oberw.;Oberschule;369;211;158;1
+2020/2021;91 Cotta;Grundschule;389;204;185;1
+2020/2021;91 Cotta;Gymnasium;840;401;439;1
+2020/2021;91 Cotta;Förderschule;254;142;112;1
+2020/2021;92 Löbtau-Nord;Grundschule;284;139;145;1
+2020/2021;92 Löbtau-Nord;Oberschule;457;226;231;1
+2020/2021;93 Löbtau-Süd;Grundschule;319;177;142;1
+2020/2021;93 Löbtau-Süd;Oberschule;374;185;189;1
+2020/2021;94 Naußlitz;Grundschule;561;292;269;2
+2020/2021;95 Gorbitz-Süd;Grundschule;457;240;217;2
+2020/2021;95 Gorbitz-Süd;Gymnasium;205;107;98;1
+2020/2021;96 Gorbitz-Ost;Gymnasium;104;60;44;1
+2020/2021;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;316;156;160;1
+2020/2021;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;403;204;199;1
+2020/2021;98 Briesnitz;Grundschule;670;351;319;3
+2020/2021;98 Briesnitz;Oberschule;454;233;221;1
+2020/2021;98 Briesnitz;Förderschule;102;67;35;1
+2020/2021;99 Altfranken/Gompitz;Grundschule;106;64;42;1
+2021/2022;02 Pirnaische Vorstadt;Gymnasium;2402;1175;1227;3
+2021/2022;03 Seevorstadt-Ost;Grundschule;519;263;256;2
+2021/2022;03 Seevorstadt-Ost;Gymnasium;1237;648;589;1
+2021/2022;03 Seevorstadt-Ost;Förderschule;77;69;8;1
+2021/2022;04 Wilsdruffer Vs./Seevs.-West;Grundschule;469;246;223;2
+2021/2022;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;268;143;125;1
+2021/2022;05 Friedrichstadt;Grundschule;322;164;158;2
+2021/2022;05 Friedrichstadt;Oberschule;234;159;75;1
+2021/2022;05 Friedrichstadt;Gymnasium;472;255;217;1
+2021/2022;06 Johannstadt-Nord;Grundschule;298;142;156;1
+2021/2022;06 Johannstadt-Nord;Oberschule;357;209;148;1
+2021/2022;06 Johannstadt-Nord;Gymnasium;121;57;64;1
+2021/2022;06 Johannstadt-Nord;Abendgymnasium;80;44;36;1
+2021/2022;07 Johannstadt-Süd;Grundschule;337;184;153;1
+2021/2022;07 Johannstadt-Süd;Gymnasium;1006;488;518;1
+2021/2022;07 Johannstadt-Süd;Förderschule;181;97;84;1
+2021/2022;11 Äußere Neustadt (Antonstadt);Grundschule;311;166;145;1
+2021/2022;11 Äußere Neustadt (Antonstadt);Oberschule;253;161;92;1
+2021/2022;11 Äußere Neustadt (Antonstadt);Gymnasium;755;390;365;1
+2021/2022;12 Radeberger Vorstadt;Grundschule;563;280;283;2
+2021/2022;12 Radeberger Vorstadt;Förderschule;437;294;143;2
+2021/2022;12 Radeberger Vorstadt;freie Waldorfschule;770;350;420;1
+2021/2022;13 Innere Neustadt;Grundschule;382;199;183;1
+2021/2022;13 Innere Neustadt;Oberschule;398;206;192;1
+2021/2022;13 Innere Neustadt;Gymnasium;741;234;507;1
+2021/2022;14 Leipziger Vorstadt;Grundschule;573;287;286;2
+2021/2022;15 Albertstadt;Grundschule;206;105;101;2
+2021/2022;15 Albertstadt;Oberschule;381;206;175;3
+2021/2022;21 Pieschen-Süd;Grundschule;421;220;201;2
+2021/2022;21 Pieschen-Süd;Oberschule;365;189;176;1
+2021/2022;21 Pieschen-Süd;Förderschule;247;159;88;1
+2021/2022;22 Mickten;Grundschule;574;278;296;2
+2021/2022;22 Mickten;Oberschule;454;252;202;1
+2021/2022;23 Kaditz;Grundschule;278;147;131;1
+2021/2022;24 Trachau;Grundschule;370;189;181;1
+2021/2022;24 Trachau;Oberschule;566;268;298;1
+2021/2022;25 Pieschen-N/Trachenberge;Grundschule;575;310;265;2
+2021/2022;25 Pieschen-N/Trachenberge;Oberschule;495;280;215;1
+2021/2022;25 Pieschen-N/Trachenberge;Gymnasium;2310;1100;1210;3
+2021/2022;25 Pieschen-N/Trachenberge;Förderschule;94;58;36;1
+2021/2022;31 Klotzsche;Grundschule;469;244;225;2
+2021/2022;31 Klotzsche;Oberschule;374;185;189;1
+2021/2022;32 Hellerau/Wilschdorf;Grundschule;377;188;189;2
+2021/2022;35 Weixdorf;Grundschule;284;151;133;1
+2021/2022;35 Weixdorf;Oberschule;432;221;211;1
+2021/2022;36 Langebrück/Schönborn;Grundschule;201;100;101;1
+2021/2022;41 Loschwitz/Wachwitz;Grundschule;193;100;93;1
+2021/2022;41 Loschwitz/Wachwitz;Oberschule;497;248;249;1
+2021/2022;42 Bühlau/Weißer Hirsch;Grundschule;660;340;320;3
+2021/2022;42 Bühlau/Weißer Hirsch;Oberschule;74;33;41;1
+2021/2022;42 Bühlau/Weißer Hirsch;Gymnasium;1248;575;673;1
+2021/2022;43 Hosterwitz/Pillnitz;Grundschule;90;55;35;1
+2021/2022;43 Hosterwitz/Pillnitz;Oberschule;275;161;114;1
+2021/2022;45 Weißig;Grundschule;196;106;90;1
+2021/2022;45 Weißig;Oberschule;454;254;200;1
+2021/2022;47 Schönfeld/Schullwitz;Grundschule;303;153;150;1
+2021/2022;51 Blasewitz;Grundschule;743;389;354;2
+2021/2022;51 Blasewitz;Gymnasium;150;71;79;1
+2021/2022;52 Striesen-Ost;Grundschule;325;156;169;1
+2021/2022;52 Striesen-Ost;Oberschule;372;199;173;1
+2021/2022;52 Striesen-Ost;Gymnasium;843;415;428;1
+2021/2022;52 Striesen-Ost;Förderschule;151;86;65;2
+2021/2022;53 Striesen-Süd;Grundschule;431;212;219;2
+2021/2022;53 Striesen-Süd;Oberschule;224;110;114;1
+2021/2022;54 Striesen-West;Grundschule;573;287;286;2
+2021/2022;54 Striesen-West;Oberschule;243;134;109;1
+2021/2022;54 Striesen-West;Gymnasium;805;549;256;2
+2021/2022;55 Tolkewitz/Seidnitz-Nord;Grundschule;573;305;268;2
+2021/2022;55 Tolkewitz/Seidnitz-Nord;Oberschule;916;478;438;2
+2021/2022;55 Tolkewitz/Seidnitz-Nord;Gymnasium;886;421;465;2
+2021/2022;56 Seidnitz/Dobritz;Grundschule;588;302;286;2
+2021/2022;56 Seidnitz/Dobritz;Förderschule;113;62;51;1
+2021/2022;57 Gruna;Grundschule;286;152;134;1
+2021/2022;57 Gruna;Oberschule;442;234;208;2
+2021/2022;57 Gruna;Gymnasium;815;375;440;1
+2021/2022;57 Gruna;Abendoberschule;353;202;151;1
+2021/2022;61 Leuben;Grundschule;376;198;178;2
+2021/2022;61 Leuben;Oberschule;743;352;391;2
+2021/2022;61 Leuben;Gymnasium;534;239;295;1
+2021/2022;62 Laubegast;Grundschule;419;212;207;1
+2021/2022;62 Laubegast;Oberschule;418;227;191;1
+2021/2022;63 Kleinzschachwitz;Grundschule;596;311;285;3
+2021/2022;64 Großzschachwitz;Grundschule;201;99;102;1
+2021/2022;64 Großzschachwitz;Oberschule;152;76;76;1
+2021/2022;64 Großzschachwitz;Gymnasium;430;188;242;1
+2021/2022;71 Prohlis-Nord;Grundschule;608;308;300;2
+2021/2022;71 Prohlis-Nord;Oberschule;429;205;224;1
+2021/2022;71 Prohlis-Nord;Gymnasium;972;448;524;1
+2021/2022;72 Prohlis-Süd;Förderschule;197;116;81;1
+2021/2022;73 Niedersedlitz;Grundschule;323;165;158;1
+2021/2022;73 Niedersedlitz;freie Waldorfschule;319;161;158;1
+2021/2022;74 Lockwitz;Grundschule;211;120;91;1
+2021/2022;74 Lockwitz;Oberschule;227;126;101;1
+2021/2022;75 Leubnitz-Neuostra;Grundschule;321;161;160;1
+2021/2022;75 Leubnitz-Neuostra;Oberschule;486;243;243;1
+2021/2022;75 Leubnitz-Neuostra;Förderschule;76;68;8;1
+2021/2022;76 Strehlen;Grundschule;532;263;269;2
+2021/2022;76 Strehlen;Oberschule;334;175;159;1
+2021/2022;76 Strehlen;Förderschule;175;113;62;1
+2021/2022;76 Strehlen;freie Waldorfschule;34;23;11;1
+2021/2022;81 Südvorstadt-West;Grundschule;216;104;112;1
+2021/2022;81 Südvorstadt-West;Gymnasium;1060;555;505;1
+2021/2022;81 Südvorstadt-West;Förderschule;136;95;41;1
+2021/2022;82 Südvorstadt-Ost;Grundschule;276;128;148;1
+2021/2022;82 Südvorstadt-Ost;Oberschule;409;225;184;1
+2021/2022;82 Südvorstadt-Ost;Gymnasium;265;105;160;1
+2021/2022;83 Räcknitz/Zschertnitz;Grundschule;212;90;122;1
+2021/2022;83 Räcknitz/Zschertnitz;Gymnasium;1008;448;560;1
+2021/2022;84 Kleinpestitz/Mockritz;Grundschule;425;234;191;2
+2021/2022;84 Kleinpestitz/Mockritz;Oberschule;227;136;91;1
+2021/2022;84 Kleinpestitz/Mockritz;Förderschule;73;34;39;1
+2021/2022;85 Coschütz/Gittersee;Grundschule;227;112;115;2
+2021/2022;85 Coschütz/Gittersee;Oberschule;44;25;19;1
+2021/2022;86 Plauen;Grundschule;823;429;394;2
+2021/2022;86 Plauen;Oberschule;398;194;204;1
+2021/2022;86 Plauen;Gymnasium;933;470;463;1
+2021/2022;90 Cossebaude/Mobschatz/Oberw.;Grundschule;232;103;129;1
+2021/2022;90 Cossebaude/Mobschatz/Oberw.;Oberschule;337;188;149;1
+2021/2022;91 Cotta;Grundschule;372;205;167;1
+2021/2022;91 Cotta;Förderschule;258;149;109;1
+2021/2022;92 Löbtau-Nord;Grundschule;300;138;162;1
+2021/2022;92 Löbtau-Nord;Oberschule;462;235;227;1
+2021/2022;93 Löbtau-Süd;Grundschule;312;173;139;1
+2021/2022;93 Löbtau-Süd;Oberschule;368;182;186;1
+2021/2022;94 Naußlitz;Grundschule;572;303;269;2
+2021/2022;95 Gorbitz-Süd;Grundschule;407;213;194;2
+2021/2022;95 Gorbitz-Süd;Gymnasium;209;105;104;1
+2021/2022;96 Gorbitz-Ost;Gymnasium;186;104;82;1
+2021/2022;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;305;150;155;1
+2021/2022;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;864;447;417;2
+2021/2022;98 Briesnitz;Grundschule;668;362;306;3
+2021/2022;98 Briesnitz;Förderschule;95;64;31;1
+2021/2022;99 Altfranken/Gompitz;Grundschule;106;63;43;1
+2022/2023;02 Pirnaische Vorstadt;Gymnasium;2429;1182;1247;3
+2022/2023;03 Seevorstadt-Ost;Grundschule;553;264;289;2
+2022/2023;03 Seevorstadt-Ost;Gymnasium;1222;648;574;1
+2022/2023;03 Seevorstadt-Ost;Förderschule;80;71;9;1
+2022/2023;04 Wilsdruffer Vs./Seevs.-West;Grundschule;448;246;202;2
+2022/2023;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;269;134;135;1
+2022/2023;05 Friedrichstadt;Grundschule;332;174;158;2
+2022/2023;05 Friedrichstadt;Oberschule;229;148;81;1
+2022/2023;05 Friedrichstadt;Gymnasium;469;261;208;1
+2022/2023;06 Johannstadt-Nord;Grundschule;310;151;159;1
+2022/2023;06 Johannstadt-Nord;Oberschule;343;185;158;1
+2022/2023;06 Johannstadt-Nord;Gymnasium;196;90;106;1
+2022/2023;06 Johannstadt-Nord;Abendgymnasium;78;44;34;1
+2022/2023;07 Johannstadt-Süd;Grundschule;368;182;186;1
+2022/2023;07 Johannstadt-Süd;Gymnasium;995;480;515;1
+2022/2023;07 Johannstadt-Süd;Förderschule;170;96;74;1
+2022/2023;11 Äußere Neustadt (Antonstadt);Grundschule;328;175;153;1
+2022/2023;11 Äußere Neustadt (Antonstadt);Oberschule;254;159;95;1
+2022/2023;11 Äußere Neustadt (Antonstadt);Gymnasium;782;401;381;1
+2022/2023;12 Radeberger Vorstadt;Grundschule;607;295;312;2
+2022/2023;12 Radeberger Vorstadt;Förderschule;417;286;131;2
+2022/2023;12 Radeberger Vorstadt;freie Waldorfschule;797;366;431;1
+2022/2023;13 Innere Neustadt;Grundschule;362;190;172;1
+2022/2023;13 Innere Neustadt;Oberschule;460;248;212;1
+2022/2023;13 Innere Neustadt;Gymnasium;720;224;496;1
+2022/2023;14 Leipziger Vorstadt;Grundschule;625;310;315;2
+2022/2023;15 Albertstadt;Grundschule;203;103;100;2
+2022/2023;15 Albertstadt;Oberschule;321;173;148;2
+2022/2023;15 Albertstadt;Gemeinschaftsschule;190;104;86;1
+2022/2023;21 Pieschen-Süd;Grundschule;452;225;227;2
+2022/2023;21 Pieschen-Süd;Oberschule;362;189;173;1
+2022/2023;21 Pieschen-Süd;Förderschule;251;160;91;1
+2022/2023;22 Mickten;Grundschule;595;276;319;2
+2022/2023;22 Mickten;Oberschule;462;261;201;1
+2022/2023;23 Kaditz;Grundschule;274;142;132;1
+2022/2023;24 Trachau;Grundschule;334;159;175;1
+2022/2023;24 Trachau;Oberschule;548;252;296;1
+2022/2023;25 Pieschen-N/Trachenberge;Grundschule;596;331;265;2
+2022/2023;25 Pieschen-N/Trachenberge;Oberschule;635;375;260;1
+2022/2023;25 Pieschen-N/Trachenberge;Gymnasium;1457;680;777;2
+2022/2023;25 Pieschen-N/Trachenberge;Förderschule;102;59;43;1
+2022/2023;25 Pieschen-N/Trachenberge;Abendoberschule;356;197;159;1
+2022/2023;31 Klotzsche;Grundschule;655;322;333;3
+2022/2023;31 Klotzsche;Oberschule;360;183;177;1
+2022/2023;31 Klotzsche;Gymnasium;1018;515;503;1
+2022/2023;32 Hellerau/Wilschdorf;Grundschule;211;99;112;1
+2022/2023;35 Weixdorf;Grundschule;266;145;121;1
+2022/2023;35 Weixdorf;Oberschule;425;223;202;1
+2022/2023;36 Langebrück/Schönborn;Grundschule;208;103;105;1
+2022/2023;41 Loschwitz/Wachwitz;Grundschule;187;95;92;1
+2022/2023;41 Loschwitz/Wachwitz;Oberschule;500;250;250;1
+2022/2023;42 Bühlau/Weißer Hirsch;Grundschule;713;370;343;3
+2022/2023;42 Bühlau/Weißer Hirsch;Oberschule;95;47;48;1
+2022/2023;42 Bühlau/Weißer Hirsch;Gymnasium;1263;586;677;1
+2022/2023;43 Hosterwitz/Pillnitz;Grundschule;84;53;31;1
+2022/2023;43 Hosterwitz/Pillnitz;Oberschule;267;157;110;1
+2022/2023;45 Weißig;Grundschule;206;113;93;1
+2022/2023;45 Weißig;Oberschule;446;239;207;1
+2022/2023;47 Schönfeld/Schullwitz;Grundschule;292;156;136;1
+2022/2023;51 Blasewitz;Grundschule;806;413;393;2
+2022/2023;51 Blasewitz;Gymnasium;159;72;87;1
+2022/2023;52 Striesen-Ost;Grundschule;320;153;167;1
+2022/2023;52 Striesen-Ost;Oberschule;364;185;179;1
+2022/2023;52 Striesen-Ost;Gymnasium;866;417;449;1
+2022/2023;52 Striesen-Ost;Förderschule;159;91;68;2
+2022/2023;53 Striesen-Süd;Grundschule;460;246;214;2
+2022/2023;53 Striesen-Süd;Oberschule;232;115;117;1
+2022/2023;54 Striesen-West;Grundschule;584;295;289;2
+2022/2023;54 Striesen-West;Oberschule;234;128;106;1
+2022/2023;54 Striesen-West;Gymnasium;874;580;294;2
+2022/2023;55 Tolkewitz/Seidnitz-Nord;Grundschule;589;312;277;2
+2022/2023;55 Tolkewitz/Seidnitz-Nord;Oberschule;1025;541;484;2
+2022/2023;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1188;555;633;2
+2022/2023;56 Seidnitz/Dobritz;Grundschule;617;315;302;2
+2022/2023;56 Seidnitz/Dobritz;Förderschule;195;115;80;2
+2022/2023;57 Gruna;Grundschule;306;155;151;1
+2022/2023;57 Gruna;Oberschule;487;255;232;2
+2022/2023;57 Gruna;Gymnasium;817;395;422;1
+2022/2023;61 Leuben;Grundschule;398;207;191;2
+2022/2023;61 Leuben;Oberschule;736;356;380;2
+2022/2023;61 Leuben;Gymnasium;532;238;294;1
+2022/2023;62 Laubegast;Grundschule;424;212;212;1
+2022/2023;62 Laubegast;Oberschule;397;210;187;1
+2022/2023;63 Kleinzschachwitz;Grundschule;604;310;294;3
+2022/2023;64 Großzschachwitz;Grundschule;194;98;96;1
+2022/2023;64 Großzschachwitz;Oberschule;154;79;75;1
+2022/2023;64 Großzschachwitz;Gymnasium;430;191;239;1
+2022/2023;71 Prohlis-Nord;Grundschule;653;349;304;2
+2022/2023;71 Prohlis-Nord;Oberschule;465;226;239;1
+2022/2023;71 Prohlis-Nord;Gymnasium;916;427;489;1
+2022/2023;72 Prohlis-Süd;Förderschule;186;107;79;1
+2022/2023;73 Niedersedlitz;Grundschule;351;169;182;1
+2022/2023;73 Niedersedlitz;freie Waldorfschule;356;176;180;1
+2022/2023;74 Lockwitz;Grundschule;217;120;97;1
+2022/2023;74 Lockwitz;Oberschule;247;129;118;1
+2022/2023;75 Leubnitz-Neuostra;Grundschule;324;162;162;1
+2022/2023;75 Leubnitz-Neuostra;Oberschule;635;336;299;1
+2022/2023;75 Leubnitz-Neuostra;Förderschule;81;76;5;1
+2022/2023;76 Strehlen;Grundschule;568;291;277;2
+2022/2023;76 Strehlen;Oberschule;381;198;183;1
+2022/2023;76 Strehlen;Förderschule;188;122;66;1
+2022/2023;76 Strehlen;freie Waldorfschule;51;32;19;1
+2022/2023;81 Südvorstadt-West;Grundschule;197;106;91;1
+2022/2023;81 Südvorstadt-West;Gymnasium;1144;592;552;1
+2022/2023;81 Südvorstadt-West;Förderschule;71;50;21;1
+2022/2023;82 Südvorstadt-Ost;Grundschule;275;123;152;1
+2022/2023;82 Südvorstadt-Ost;Oberschule;418;224;194;1
+2022/2023;82 Südvorstadt-Ost;Gymnasium;305;115;190;1
+2022/2023;83 Räcknitz/Zschertnitz;Grundschule;213;99;114;1
+2022/2023;83 Räcknitz/Zschertnitz;Gymnasium;1001;432;569;1
+2022/2023;84 Kleinpestitz/Mockritz;Grundschule;169;89;80;1
+2022/2023;84 Kleinpestitz/Mockritz;Förderschule;76;38;38;1
+2022/2023;84 Kleinpestitz/Mockritz;Gemeinschaftsschule;619;323;296;1
+2022/2023;85 Coschütz/Gittersee;Grundschule;245;124;121;2
+2022/2023;85 Coschütz/Gittersee;Oberschule;42;22;20;1
+2022/2023;86 Plauen;Grundschule;898;477;421;2
+2022/2023;86 Plauen;Oberschule;416;207;209;1
+2022/2023;86 Plauen;Gymnasium;965;487;478;1
+2022/2023;90 Cossebaude/Mobschatz/Oberw.;Grundschule;227;100;127;1
+2022/2023;90 Cossebaude/Mobschatz/Oberw.;Oberschule;327;190;137;1
+2022/2023;91 Cotta;Grundschule;382;206;176;1
+2022/2023;91 Cotta;Förderschule;261;155;106;1
+2022/2023;92 Löbtau-Nord;Grundschule;302;138;164;1
+2022/2023;92 Löbtau-Nord;Oberschule;494;248;246;1
+2022/2023;93 Löbtau-Süd;Grundschule;313;164;149;1
+2022/2023;93 Löbtau-Süd;Oberschule;382;198;184;1
+2022/2023;94 Naußlitz;Grundschule;601;310;291;2
+2022/2023;95 Gorbitz-Süd;Grundschule;469;246;223;2
+2022/2023;95 Gorbitz-Süd;Gymnasium;226;113;113;1
+2022/2023;96 Gorbitz-Ost;Gymnasium;323;178;145;1
+2022/2023;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;340;174;166;1
+2022/2023;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;873;466;407;2
+2022/2023;98 Briesnitz;Grundschule;688;353;335;3
+2022/2023;98 Briesnitz;Förderschule;96;62;34;1
+2022/2023;99 Altfranken/Gompitz;Grundschule;107;62;45;1
+2023/2024;02 Pirnaische Vorstadt;Gymnasium;1613;811;802;2
+2023/2024;03 Seevorstadt-Ost;Grundschule;582;286;296;2
+2023/2024;03 Seevorstadt-Ost;Gymnasium;1227;654;573;1
+2023/2024;03 Seevorstadt-Ost;Förderschule;84;74;10;1
+2023/2024;04 Wilsdruffer Vs./Seevs.-West;Grundschule;448;255;193;2
+2023/2024;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;273;141;132;1
+2023/2024;05 Friedrichstadt;Grundschule;355;188;167;2
+2023/2024;05 Friedrichstadt;Oberschule;224;150;74;1
+2023/2024;05 Friedrichstadt;Gymnasium;475;262;213;1
+2023/2024;06 Johannstadt-Nord;Grundschule;341;179;162;1
+2023/2024;06 Johannstadt-Nord;Oberschule;349;176;173;1
+2023/2024;06 Johannstadt-Nord;Gymnasium;302;134;168;1
+2023/2024;06 Johannstadt-Nord;Abendgymnasium;88;49;39;1
+2023/2024;07 Johannstadt-Süd;Grundschule;372;186;186;1
+2023/2024;07 Johannstadt-Süd;Gymnasium;985;461;524;1
+2023/2024;07 Johannstadt-Süd;Förderschule;141;75;66;1
+2023/2024;11 Äußere Neustadt (Antonstadt);Grundschule;344;187;157;1
+2023/2024;11 Äußere Neustadt (Antonstadt);Oberschule;258;149;109;1
+2023/2024;11 Äußere Neustadt (Antonstadt);Gymnasium;804;424;380;1
+2023/2024;12 Radeberger Vorstadt;Grundschule;555;283;272;2
+2023/2024;12 Radeberger Vorstadt;Förderschule;429;292;137;2
+2023/2024;12 Radeberger Vorstadt;freie Waldorfschule;781;351;430;1
+2023/2024;13 Innere Neustadt;Grundschule;368;181;187;1
+2023/2024;13 Innere Neustadt;Oberschule;442;235;207;1
+2023/2024;13 Innere Neustadt;Gymnasium;734;224;510;1
+2023/2024;14 Leipziger Vorstadt;Grundschule;631;329;302;2
+2023/2024;15 Albertstadt;Grundschule;200;101;99;2
+2023/2024;15 Albertstadt;Oberschule;323;180;143;2
+2023/2024;15 Albertstadt;Gemeinschaftsschule;436;209;227;1
+2023/2024;21 Pieschen-Süd;Grundschule;477;227;250;2
+2023/2024;21 Pieschen-Süd;Oberschule;362;193;169;1
+2023/2024;21 Pieschen-Süd;Förderschule;247;153;94;1
+2023/2024;22 Mickten;Grundschule;576;264;312;2
+2023/2024;22 Mickten;Oberschule;451;263;188;1
+2023/2024;23 Kaditz;Grundschule;254;139;115;1
+2023/2024;24 Trachau;Grundschule;324;165;159;1
+2023/2024;24 Trachau;Oberschule;512;230;282;1
+2023/2024;25 Pieschen-N/Trachenberge;Grundschule;630;344;286;2
+2023/2024;25 Pieschen-N/Trachenberge;Oberschule;732;422;310;1
+2023/2024;25 Pieschen-N/Trachenberge;Gymnasium;1623;767;856;2
+2023/2024;25 Pieschen-N/Trachenberge;Förderschule;104;59;45;1
+2023/2024;25 Pieschen-N/Trachenberge;Abendoberschule;331;169;162;1
+2023/2024;31 Klotzsche;Grundschule;651;326;325;3
+2023/2024;31 Klotzsche;Oberschule;362;195;167;1
+2023/2024;31 Klotzsche;Gymnasium;1075;529;546;1
+2023/2024;32 Hellerau/Wilschdorf;Grundschule;214;93;121;2
+2023/2024;35 Weixdorf;Grundschule;257;135;122;1
+2023/2024;35 Weixdorf;Oberschule;449;230;219;1
+2023/2024;36 Langebrück/Schönborn;Grundschule;199;97;102;1
+2023/2024;41 Loschwitz/Wachwitz;Grundschule;189;105;84;1
+2023/2024;41 Loschwitz/Wachwitz;Oberschule;496;251;245;1
+2023/2024;42 Bühlau/Weißer Hirsch;Grundschule;732;381;351;3
+2023/2024;42 Bühlau/Weißer Hirsch;Oberschule;110;59;51;1
+2023/2024;42 Bühlau/Weißer Hirsch;Gymnasium;1261;589;672;1
+2023/2024;43 Hosterwitz/Pillnitz;Grundschule;85;48;37;1
+2023/2024;43 Hosterwitz/Pillnitz;Oberschule;255;158;97;1
+2023/2024;45 Weißig;Grundschule;211;118;93;1
+2023/2024;45 Weißig;Oberschule;431;233;198;1
+2023/2024;47 Schönfeld/Schullwitz;Grundschule;283;153;130;1
+2023/2024;51 Blasewitz;Grundschule;775;405;370;2
+2023/2024;51 Blasewitz;Gymnasium;142;66;76;1
+2023/2024;52 Striesen-Ost;Grundschule;317;157;160;1
+2023/2024;52 Striesen-Ost;Oberschule;375;184;191;1
+2023/2024;52 Striesen-Ost;Gymnasium;850;409;441;1
+2023/2024;52 Striesen-Ost;Förderschule;153;93;60;2
+2023/2024;53 Striesen-Süd;Grundschule;444;235;209;2
+2023/2024;53 Striesen-Süd;Oberschule;255;122;133;1
+2023/2024;54 Striesen-West;Grundschule;591;286;305;2
+2023/2024;54 Striesen-West;Oberschule;227;118;109;1
+2023/2024;54 Striesen-West;Gymnasium;821;550;271;2
+2023/2024;55 Tolkewitz/Seidnitz-Nord;Grundschule;596;307;289;2
+2023/2024;55 Tolkewitz/Seidnitz-Nord;Oberschule;1014;548;466;2
+2023/2024;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1369;650;719;3
+2023/2024;56 Seidnitz/Dobritz;Grundschule;801;400;401;3
+2023/2024;56 Seidnitz/Dobritz;Förderschule;202;119;83;2
+2023/2024;57 Gruna;Grundschule;318;152;166;1
+2023/2024;57 Gruna;Oberschule;504;276;228;2
+2023/2024;57 Gruna;Gymnasium;819;404;415;1
+2023/2024;61 Leuben;Grundschule;402;215;187;2
+2023/2024;61 Leuben;Oberschule;775;385;390;2
+2023/2024;61 Leuben;Gymnasium;534;236;298;1
+2023/2024;62 Laubegast;Grundschule;426;213;213;1
+2023/2024;62 Laubegast;Oberschule;422;220;202;1
+2023/2024;63 Kleinzschachwitz;Grundschule;432;219;213;2
+2023/2024;64 Großzschachwitz;Grundschule;193;93;100;1
+2023/2024;64 Großzschachwitz;Oberschule;158;90;68;1
+2023/2024;64 Großzschachwitz;Gymnasium;413;184;229;1
+2023/2024;71 Prohlis-Nord;Grundschule;618;324;294;2
+2023/2024;71 Prohlis-Nord;Oberschule;491;240;251;1
+2023/2024;71 Prohlis-Nord;Gymnasium;918;427;491;1
+2023/2024;72 Prohlis-Süd;Förderschule;190;105;85;1
+2023/2024;73 Niedersedlitz;Grundschule;351;175;176;1
+2023/2024;73 Niedersedlitz;freie Waldorfschule;436;210;226;1
+2023/2024;74 Lockwitz;Grundschule;226;116;110;1
+2023/2024;74 Lockwitz;Oberschule;261;135;126;1
+2023/2024;75 Leubnitz-Neuostra;Oberschule;512;272;240;1
+2023/2024;75 Leubnitz-Neuostra;Förderschule;90;84;6;1
+2023/2024;76 Strehlen;Grundschule;569;267;302;2
+2023/2024;76 Strehlen;Oberschule;401;215;186;1
+2023/2024;76 Strehlen;Förderschule;202;130;72;1
+2023/2024;76 Strehlen;freie Waldorfschule;49;32;17;1
+2023/2024;81 Südvorstadt-West;Grundschule;203;104;99;1
+2023/2024;81 Südvorstadt-West;Gymnasium;1188;599;589;1
+2023/2024;81 Südvorstadt-West;Förderschule;75;54;21;1
+2023/2024;82 Südvorstadt-Ost;Grundschule;305;136;169;1
+2023/2024;82 Südvorstadt-Ost;Oberschule;403;219;184;1
+2023/2024;82 Südvorstadt-Ost;Gymnasium;320;135;185;1
+2023/2024;83 Räcknitz/Zschertnitz;Grundschule;209;97;112;1
+2023/2024;83 Räcknitz/Zschertnitz;Gymnasium;998;414;584;1
+2023/2024;84 Kleinpestitz/Mockritz;Grundschule;502;256;246;2
+2023/2024;84 Kleinpestitz/Mockritz;Förderschule;79;44;35;1
+2023/2024;84 Kleinpestitz/Mockritz;Gemeinschaftsschule;711;362;349;1
+2023/2024;85 Coschütz/Gittersee;Grundschule;250;130;120;2
+2023/2024;85 Coschütz/Gittersee;Oberschule;47;30;17;1
+2023/2024;86 Plauen;Grundschule;833;430;403;2
+2023/2024;86 Plauen;Oberschule;417;202;215;1
+2023/2024;86 Plauen;Gymnasium;998;527;471;1
+2023/2024;90 Cossebaude/Mobschatz/Oberw.;Grundschule;231;101;130;1
+2023/2024;90 Cossebaude/Mobschatz/Oberw.;Oberschule;314;179;135;1
+2023/2024;91 Cotta;Grundschule;380;200;180;1
+2023/2024;91 Cotta;Gymnasium;847;401;446;1
+2023/2024;91 Cotta;Förderschule;262;157;105;1
+2023/2024;92 Löbtau-Nord;Grundschule;306;140;166;1
+2023/2024;92 Löbtau-Nord;Oberschule;502;257;245;1
+2023/2024;93 Löbtau-Süd;Grundschule;338;182;156;1
+2023/2024;93 Löbtau-Süd;Oberschule;370;199;171;1
+2023/2024;94 Naußlitz;Grundschule;570;268;302;2
+2023/2024;95 Gorbitz-Süd;Grundschule;508;267;241;2
+2023/2024;95 Gorbitz-Süd;Gymnasium;246;118;128;1
+2023/2024;96 Gorbitz-Ost;Gymnasium;333;196;137;1
+2023/2024;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;355;187;168;1
+2023/2024;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;409;208;201;1
+2023/2024;98 Briesnitz;Grundschule;682;339;343;3
+2023/2024;98 Briesnitz;Oberschule;500;264;236;1
+2023/2024;98 Briesnitz;Förderschule;99;68;31;1
+2023/2024;99 Altfranken/Gompitz;Grundschule;101;55;46;1
+2024/2025;02 Pirnaische Vorstadt;Gymnasium;2528;1255;1273;3
+2024/2025;03 Seevorstadt-Ost;Grundschule;598;313;285;2
+2024/2025;03 Seevorstadt-Ost;Gymnasium;1248;663;585;1
+2024/2025;03 Seevorstadt-Ost;Förderschule;86;73;13;1
+2024/2025;04 Wilsdruffer Vs./Seevs.-West;Grundschule;472;262;210;2
+2024/2025;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;266;124;142;1
+2024/2025;05 Friedrichstadt;Grundschule;405;215;190;2
+2024/2025;05 Friedrichstadt;Oberschule;207;138;69;1
+2024/2025;05 Friedrichstadt;Gymnasium;495;276;219;1
+2024/2025;06 Johannstadt-Nord;Grundschule;353;175;178;1
+2024/2025;06 Johannstadt-Nord;Oberschule;354;169;185;1
+2024/2025;06 Johannstadt-Nord;Gymnasium;390;176;214;1
+2024/2025;06 Johannstadt-Nord;Abendgymnasium;91;41;50;1
+2024/2025;07 Johannstadt-Süd;Grundschule;367;175;192;1
+2024/2025;07 Johannstadt-Süd;Förderschule;139;83;56;1
+2024/2025;11 Äußere Neustadt (Antonstadt);Grundschule;377;203;174;1
+2024/2025;11 Äußere Neustadt (Antonstadt);Oberschule;265;154;111;1
+2024/2025;11 Äußere Neustadt (Antonstadt);Gymnasium;814;423;391;1
+2024/2025;12 Radeberger Vorstadt;Grundschule;576;295;281;2
+2024/2025;12 Radeberger Vorstadt;Förderschule;399;265;134;2
+2024/2025;12 Radeberger Vorstadt;freie Waldorfschule;774;344;430;1
+2024/2025;13 Innere Neustadt;Grundschule;362;175;187;1
+2024/2025;13 Innere Neustadt;Oberschule;470;239;231;1
+2024/2025;13 Innere Neustadt;Gymnasium;721;221;500;1
+2024/2025;14 Leipziger Vorstadt;Grundschule;634;314;320;2
+2024/2025;15 Albertstadt;Grundschule;229;111;118;2
+2024/2025;15 Albertstadt;Oberschule;324;173;151;2
+2024/2025;15 Albertstadt;Gemeinschaftsschule;554;283;271;1
+2024/2025;21 Pieschen-Süd;Grundschule;526;258;268;2
+2024/2025;21 Pieschen-Süd;Oberschule;351;173;178;1
+2024/2025;21 Pieschen-Süd;Förderschule;249;147;102;1
+2024/2025;22 Mickten;Grundschule;553;252;301;2
+2024/2025;22 Mickten;Oberschule;477;276;201;1
+2024/2025;23 Kaditz;Grundschule;252;147;105;1
+2024/2025;24 Trachau;Grundschule;344;163;181;1
+2024/2025;24 Trachau;Oberschule;518;252;266;1
+2024/2025;25 Pieschen-N/Trachenberge;Grundschule;604;322;282;2
+2024/2025;25 Pieschen-N/Trachenberge;Oberschule;785;446;339;1
+2024/2025;25 Pieschen-N/Trachenberge;Gymnasium;1725;819;906;2
+2024/2025;25 Pieschen-N/Trachenberge;Förderschule;97;51;46;1
+2024/2025;25 Pieschen-N/Trachenberge;Abendoberschule;321;169;152;1
+2024/2025;31 Klotzsche;Grundschule;449;226;223;2
+2024/2025;31 Klotzsche;Oberschule;382;214;168;1
+2024/2025;31 Klotzsche;Gymnasium;1092;544;548;1
+2024/2025;32 Hellerau/Wilschdorf;Grundschule;397;185;212;3
+2024/2025;35 Weixdorf;Grundschule;268;155;113;1
+2024/2025;35 Weixdorf;Oberschule;426;210;216;1
+2024/2025;36 Langebrück/Schönborn;Grundschule;198;103;95;1
+2024/2025;41 Loschwitz/Wachwitz;Grundschule;199;110;89;1
+2024/2025;41 Loschwitz/Wachwitz;Oberschule;491;242;249;1
+2024/2025;42 Bühlau/Weißer Hirsch;Grundschule;708;379;329;3
+2024/2025;42 Bühlau/Weißer Hirsch;Oberschule;133;63;70;1
+2024/2025;42 Bühlau/Weißer Hirsch;Gymnasium;1215;568;647;1
+2024/2025;43 Hosterwitz/Pillnitz;Grundschule;96;57;39;1
+2024/2025;43 Hosterwitz/Pillnitz;Oberschule;252;157;95;1
+2024/2025;45 Weißig;Grundschule;211;113;98;1
+2024/2025;45 Weißig;Oberschule;437;236;201;1
+2024/2025;47 Schönfeld/Schullwitz;Grundschule;273;154;119;1
+2024/2025;51 Blasewitz;Grundschule;795;410;385;2
+2024/2025;51 Blasewitz;Gymnasium;146;67;79;1
+2024/2025;52 Striesen-Ost;Grundschule;316;155;161;1
+2024/2025;52 Striesen-Ost;Oberschule;399;200;199;1
+2024/2025;52 Striesen-Ost;Gymnasium;851;407;444;1
+2024/2025;52 Striesen-Ost;Förderschule;161;97;64;2
+2024/2025;53 Striesen-Süd;Grundschule;440;232;208;2
+2024/2025;53 Striesen-Süd;Oberschule;275;137;138;1
+2024/2025;54 Striesen-West;Grundschule;571;283;288;2
+2024/2025;54 Striesen-West;Oberschule;234;113;121;1
+2024/2025;54 Striesen-West;Gymnasium;837;548;289;2
+2024/2025;55 Tolkewitz/Seidnitz-Nord;Grundschule;596;301;295;2
+2024/2025;55 Tolkewitz/Seidnitz-Nord;Oberschule;1032;560;472;2
+2024/2025;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1559;742;817;3
+2024/2025;56 Seidnitz/Dobritz;Grundschule;653;331;322;2
+2024/2025;56 Seidnitz/Dobritz;Förderschule;204;120;84;2
+2024/2025;57 Gruna;Grundschule;302;139;163;1
+2024/2025;57 Gruna;Oberschule;534;282;252;2
+2024/2025;57 Gruna;Gymnasium;817;405;412;1
+2024/2025;61 Leuben;Grundschule;385;211;174;2
+2024/2025;61 Leuben;Oberschule;770;375;395;2
+2024/2025;61 Leuben;Gymnasium;540;246;294;1
+2024/2025;62 Laubegast;Grundschule;432;222;210;1
+2024/2025;62 Laubegast;Oberschule;462;242;220;1
+2024/2025;63 Kleinzschachwitz;Grundschule;415;214;201;2
+2024/2025;64 Großzschachwitz;Grundschule;378;199;179;2
+2024/2025;64 Großzschachwitz;Oberschule;157;88;69;1
+2024/2025;64 Großzschachwitz;Gymnasium;423;188;235;1
+2024/2025;71 Prohlis-Nord;Grundschule;600;313;287;2
+2024/2025;71 Prohlis-Nord;Oberschule;494;250;244;1
+2024/2025;71 Prohlis-Nord;Gymnasium;914;448;466;1
+2024/2025;72 Prohlis-Süd;Förderschule;190;108;82;1
+2024/2025;73 Niedersedlitz;Grundschule;375;181;194;1
+2024/2025;73 Niedersedlitz;freie Waldorfschule;480;224;256;1
+2024/2025;74 Lockwitz;Grundschule;220;112;108;1
+2024/2025;74 Lockwitz;Oberschule;271;142;129;1
+2024/2025;75 Leubnitz-Neuostra;Grundschule;329;169;160;1
+2024/2025;75 Leubnitz-Neuostra;Oberschule;495;267;228;1
+2024/2025;75 Leubnitz-Neuostra;Förderschule;92;86;6;1
+2024/2025;76 Strehlen;Grundschule;546;254;292;2
+2024/2025;76 Strehlen;Oberschule;419;223;196;1
+2024/2025;76 Strehlen;Förderschule;195;126;69;1
+2024/2025;76 Strehlen;freie Waldorfschule;67;35;32;1
+2024/2025;81 Südvorstadt-West;Grundschule;188;95;93;1
+2024/2025;81 Südvorstadt-West;Gymnasium;1263;640;623;1
+2024/2025;81 Südvorstadt-West;Förderschule;75;53;22;1
+2024/2025;82 Südvorstadt-Ost;Grundschule;288;133;155;1
+2024/2025;82 Südvorstadt-Ost;Oberschule;400;220;180;1
+2024/2025;82 Südvorstadt-Ost;Gymnasium;336;144;192;1
+2024/2025;83 Räcknitz/Zschertnitz;Grundschule;210;99;111;1
+2024/2025;83 Räcknitz/Zschertnitz;Gymnasium;1022;417;605;1
+2024/2025;84 Kleinpestitz/Mockritz;Grundschule;167;85;82;1
+2024/2025;84 Kleinpestitz/Mockritz;Förderschule;78;49;29;1
+2024/2025;84 Kleinpestitz/Mockritz;Gemeinschaftsschule;817;423;394;1
+2024/2025;85 Coschütz/Gittersee;Grundschule;234;127;107;2
+2024/2025;85 Coschütz/Gittersee;Oberschule;54;32;22;1
+2024/2025;86 Plauen;Grundschule;837;437;400;2
+2024/2025;86 Plauen;Oberschule;412;202;210;1
+2024/2025;86 Plauen;Gymnasium;1027;537;490;1
+2024/2025;90 Cossebaude/Mobschatz/Oberw.;Grundschule;226;99;127;1
+2024/2025;90 Cossebaude/Mobschatz/Oberw.;Oberschule;323;185;138;1
+2024/2025;91 Cotta;Grundschule;385;200;185;1
+2024/2025;91 Cotta;Gymnasium;922;441;481;1
+2024/2025;91 Cotta;Förderschule;270;154;116;1
+2024/2025;92 Löbtau-Nord;Grundschule;311;150;161;1
+2024/2025;92 Löbtau-Nord;Oberschule;508;258;250;1
+2024/2025;93 Löbtau-Süd;Grundschule;344;175;169;1
+2024/2025;93 Löbtau-Süd;Oberschule;353;197;156;1
+2024/2025;94 Naußlitz;Grundschule;570;289;281;2
+2024/2025;95 Gorbitz-Süd;Grundschule;522;271;251;2
+2024/2025;95 Gorbitz-Süd;Gymnasium;269;136;133;1
+2024/2025;96 Gorbitz-Ost;Gymnasium;400;235;165;1
+2024/2025;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;349;187;162;1
+2024/2025;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;444;225;219;1
+2024/2025;98 Briesnitz;Grundschule;660;320;340;3
+2024/2025;98 Briesnitz;Oberschule;516;277;239;1
+2024/2025;98 Briesnitz;Förderschule;128;86;42;1
+2024/2025;99 Altfranken/Gompitz;Grundschule;100;47;53;1
+2025/2026;02 Pirnaische Vorstadt;Gymnasium;2472;1224;1248;3
+2025/2026;03 Seevorstadt-Ost;Grundschule;626;319;307;2
+2025/2026;03 Seevorstadt-Ost;Gymnasium;1244;659;585;1
+2025/2026;03 Seevorstadt-Ost;Förderschule;93;80;13;1
+2025/2026;04 Wilsdruffer Vs./Seevs.-West;Grundschule;490;267;223;2
+2025/2026;04 Wilsdruffer Vs./Seevs.-West;Gymnasium;289;141;148;1
+2025/2026;05 Friedrichstadt;Grundschule;406;209;197;2
+2025/2026;05 Friedrichstadt;Oberschule;207;141;66;1
+2025/2026;05 Friedrichstadt;Gymnasium;481;261;220;1
+2025/2026;06 Johannstadt-Nord;Grundschule;342;171;171;1
+2025/2026;06 Johannstadt-Nord;Oberschule;385;194;191;1
+2025/2026;06 Johannstadt-Nord;Gymnasium;427;191;236;1
+2025/2026;06 Johannstadt-Nord;Abendgymnasium;95;51;44;1
+2025/2026;07 Johannstadt-Süd;Grundschule;366;187;179;1
+2025/2026;07 Johannstadt-Süd;Förderschule;140;77;63;1
+2025/2026;11 Äußere Neustadt (Antonstadt);Grundschule;395;194;201;1
+2025/2026;11 Äußere Neustadt (Antonstadt);Oberschule;280;165;115;1
+2025/2026;11 Äußere Neustadt (Antonstadt);Gymnasium;818;434;384;1
+2025/2026;12 Radeberger Vorstadt;Grundschule;546;286;260;2
+2025/2026;12 Radeberger Vorstadt;Förderschule;398;272;126;2
+2025/2026;12 Radeberger Vorstadt;freie Waldorfschule;770;346;424;1
+2025/2026;13 Innere Neustadt;Grundschule;370;172;198;1
+2025/2026;13 Innere Neustadt;Oberschule;463;236;227;1
+2025/2026;13 Innere Neustadt;Gymnasium;717;205;512;1
+2025/2026;14 Leipziger Vorstadt;Grundschule;625;313;312;2
+2025/2026;15 Albertstadt;Grundschule;228;112;116;2
+2025/2026;15 Albertstadt;Oberschule;343;185;158;2
+2025/2026;15 Albertstadt;Gemeinschaftsschule;585;293;292;1
+2025/2026;21 Pieschen-Süd;Grundschule;509;237;272;2
+2025/2026;21 Pieschen-Süd;Oberschule;358;180;178;1
+2025/2026;21 Pieschen-Süd;Förderschule;235;143;92;1
+2025/2026;22 Mickten;Grundschule;529;244;285;2
+2025/2026;22 Mickten;Oberschule;481;276;205;1
+2025/2026;23 Kaditz;Grundschule;245;142;103;1
+2025/2026;24 Trachau;Grundschule;342;160;182;1
+2025/2026;24 Trachau;Oberschule;499;246;253;1
+2025/2026;25 Pieschen-N/Trachenberge;Grundschule;577;307;270;2
+2025/2026;25 Pieschen-N/Trachenberge;Oberschule;787;435;352;1
+2025/2026;25 Pieschen-N/Trachenberge;Gymnasium;1829;899;930;2
+2025/2026;25 Pieschen-N/Trachenberge;Förderschule;101;53;48;1
+2025/2026;25 Pieschen-N/Trachenberge;Abendoberschule;338;190;148;1
+2025/2026;31 Klotzsche;Grundschule;446;218;228;2
+2025/2026;31 Klotzsche;Oberschule;375;220;155;1
+2025/2026;31 Klotzsche;Gymnasium;1108;553;555;1
+2025/2026;32 Hellerau/Wilschdorf;Grundschule;390;180;210;3
+2025/2026;35 Weixdorf;Grundschule;257;143;114;1
+2025/2026;35 Weixdorf;Oberschule;431;213;218;1
+2025/2026;36 Langebrück/Schönborn;Grundschule;193;96;97;1
+2025/2026;41 Loschwitz/Wachwitz;Grundschule;173;100;73;1
+2025/2026;41 Loschwitz/Wachwitz;Oberschule;488;244;244;1
+2025/2026;42 Bühlau/Weißer Hirsch;Grundschule;687;361;326;3
+2025/2026;42 Bühlau/Weißer Hirsch;Oberschule;133;74;59;1
+2025/2026;42 Bühlau/Weißer Hirsch;Gymnasium;1156;553;603;1
+2025/2026;43 Hosterwitz/Pillnitz;Grundschule;108;52;56;1
+2025/2026;43 Hosterwitz/Pillnitz;Oberschule;263;167;96;1
+2025/2026;45 Weißig;Grundschule;196;96;100;1
+2025/2026;45 Weißig;Oberschule;443;240;203;1
+2025/2026;47 Schönfeld/Schullwitz;Grundschule;278;150;128;1
+2025/2026;51 Blasewitz;Grundschule;747;408;339;2
+2025/2026;51 Blasewitz;Gymnasium;140;68;72;1
+2025/2026;52 Striesen-Ost;Grundschule;296;146;150;1
+2025/2026;52 Striesen-Ost;Oberschule;418;211;207;1
+2025/2026;52 Striesen-Ost;Gymnasium;870;416;454;1
+2025/2026;52 Striesen-Ost;Förderschule;169;100;69;2
+2025/2026;53 Striesen-Süd;Grundschule;443;240;203;2
+2025/2026;53 Striesen-Süd;Oberschule;273;133;140;1
+2025/2026;54 Striesen-West;Grundschule;573;275;298;2
+2025/2026;54 Striesen-West;Oberschule;230;116;114;1
+2025/2026;54 Striesen-West;Gymnasium;850;554;296;2
+2025/2026;55 Tolkewitz/Seidnitz-Nord;Grundschule;585;292;293;2
+2025/2026;55 Tolkewitz/Seidnitz-Nord;Oberschule;1060;574;486;2
+2025/2026;55 Tolkewitz/Seidnitz-Nord;Gymnasium;1693;791;902;3
+2025/2026;56 Seidnitz/Dobritz;Grundschule;649;332;317;2
+2025/2026;56 Seidnitz/Dobritz;Förderschule;191;108;83;2
+2025/2026;57 Gruna;Grundschule;269;131;138;1
+2025/2026;57 Gruna;Oberschule;545;291;254;2
+2025/2026;57 Gruna;Gymnasium;813;396;417;1
+2025/2026;61 Leuben;Grundschule;391;211;180;2
+2025/2026;61 Leuben;Oberschule;765;377;388;2
+2025/2026;61 Leuben;Gymnasium;531;236;295;1
+2025/2026;62 Laubegast;Grundschule;420;209;211;1
+2025/2026;62 Laubegast;Oberschule;488;255;233;1
+2025/2026;63 Kleinzschachwitz;Grundschule;409;216;193;2
+2025/2026;64 Großzschachwitz;Grundschule;375;192;183;2
+2025/2026;64 Großzschachwitz;Oberschule;154;87;67;1
+2025/2026;64 Großzschachwitz;Gymnasium;414;178;236;1
+2025/2026;71 Prohlis-Nord;Grundschule;605;307;298;2
+2025/2026;71 Prohlis-Nord;Oberschule;502;256;246;1
+2025/2026;71 Prohlis-Nord;Gymnasium;892;445;447;1
+2025/2026;72 Prohlis-Süd;Förderschule;197;110;87;1
+2025/2026;73 Niedersedlitz;Grundschule;372;178;194;1
+2025/2026;73 Niedersedlitz;freie Waldorfschule;559;255;304;1
+2025/2026;74 Lockwitz;Grundschule;217;112;105;1
+2025/2026;74 Lockwitz;Oberschule;286;153;133;1
+2025/2026;75 Leubnitz-Neuostra;Grundschule;323;164;159;1
+2025/2026;75 Leubnitz-Neuostra;Oberschule;496;264;232;1
+2025/2026;75 Leubnitz-Neuostra;Förderschule;107;97;10;1
+2025/2026;76 Strehlen;Grundschule;524;240;284;2
+2025/2026;76 Strehlen;Oberschule;434;249;185;1
+2025/2026;76 Strehlen;Förderschule;207;130;77;1
+2025/2026;76 Strehlen;freie Waldorfschule;92;48;44;1
+2025/2026;81 Südvorstadt-West;Grundschule;171;84;87;1
+2025/2026;81 Südvorstadt-West;Gymnasium;1270;647;623;1
+2025/2026;81 Südvorstadt-West;Förderschule;79;59;20;1
+2025/2026;82 Südvorstadt-Ost;Grundschule;261;127;134;1
+2025/2026;82 Südvorstadt-Ost;Oberschule;453;250;203;1
+2025/2026;82 Südvorstadt-Ost;Gymnasium;356;150;206;1
+2025/2026;83 Räcknitz/Zschertnitz;Grundschule;200;95;105;1
+2025/2026;83 Räcknitz/Zschertnitz;Gymnasium;1010;416;594;1
+2025/2026;84 Kleinpestitz/Mockritz;Grundschule;160;76;84;1
+2025/2026;84 Kleinpestitz/Mockritz;Förderschule;82;48;34;1
+2025/2026;84 Kleinpestitz/Mockritz;Gemeinschaftsschule;863;437;426;1
+2025/2026;85 Coschütz/Gittersee;Grundschule;238;126;112;2
+2025/2026;85 Coschütz/Gittersee;Oberschule;53;30;23;1
+2025/2026;86 Plauen;Grundschule;815;432;383;2
+2025/2026;86 Plauen;Oberschule;427;209;218;1
+2025/2026;86 Plauen;Gymnasium;1003;543;460;1
+2025/2026;90 Cossebaude/Mobschatz/Oberw.;Grundschule;210;96;114;1
+2025/2026;90 Cossebaude/Mobschatz/Oberw.;Oberschule;356;205;151;1
+2025/2026;91 Cotta;Grundschule;362;175;187;1
+2025/2026;91 Cotta;Gymnasium;986;460;526;1
+2025/2026;91 Cotta;Förderschule;267;149;118;1
+2025/2026;92 Löbtau-Nord;Grundschule;318;159;159;1
+2025/2026;92 Löbtau-Nord;Oberschule;505;261;244;1
+2025/2026;93 Löbtau-Süd;Grundschule;343;186;157;1
+2025/2026;93 Löbtau-Süd;Oberschule;377;208;169;1
+2025/2026;94 Naußlitz;Grundschule;585;316;269;2
+2025/2026;95 Gorbitz-Süd;Grundschule;510;261;249;2
+2025/2026;95 Gorbitz-Süd;Gymnasium;284;148;136;1
+2025/2026;96 Gorbitz-Ost;Gymnasium;436;254;182;1
+2025/2026;97 Gorbitz-Nord/Neu-Omsewitz;Grundschule;351;194;157;1
+2025/2026;97 Gorbitz-Nord/Neu-Omsewitz;Oberschule;489;251;238;1
+2025/2026;98 Briesnitz;Grundschule;636;302;334;3
+2025/2026;98 Briesnitz;Oberschule;547;301;246;1
+2025/2026;98 Briesnitz;Förderschule;144;100;44;1
+2025/2026;99 Altfranken/Gompitz;Grundschule;102;47;55;1
